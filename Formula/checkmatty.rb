@@ -1,29 +1,29 @@
 class Checkmatty < Formula
   desc "Terminal chess with animated pieces and a live scoresheet"
   homepage "https://github.com/joeyfeldberg/checkmatty"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/joeyfeldberg/checkmatty/releases/download/v0.1.0/checkmatty-macos-arm64.tar.gz"
-      sha256 "8ecde3fb01162b4368a8e66cf058f0c362faf8ca1ce0a4ca8436732c96a2e6c3"
+      url "https://github.com/joeyfeldberg/checkmatty/releases/download/v0.1.1/checkmatty-macos-arm64.tar.gz"
+      sha256 "f94239c4d2d205381a96faef6c8e343779443a08a71022c50bc294522bb74241"
     end
 
     on_intel do
-      url "https://github.com/joeyfeldberg/checkmatty/releases/download/v0.1.0/checkmatty-macos-x64.tar.gz"
-      sha256 "1acc20b30822a4d70f261517598ea078320ec0dd8c3e13502d911b15779e23d1"
+      url "https://github.com/joeyfeldberg/checkmatty/releases/download/v0.1.1/checkmatty-macos-x64.tar.gz"
+      sha256 "7298dde87df909db500a43a697a799a9dbc8320724ea2b37183b68676a9be23a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/joeyfeldberg/checkmatty/releases/download/v0.1.0/checkmatty-linux-arm64.tar.gz"
-      sha256 "f107904d762cb4431e7429ce3c9a171ee339cc3f7e1dc60b11f9a8c6b9859a54"
+      url "https://github.com/joeyfeldberg/checkmatty/releases/download/v0.1.1/checkmatty-linux-arm64.tar.gz"
+      sha256 "26b85830582c0dbdcbd219522c0d2175a6511e127e2c047d6d28b1eff0bcc75a"
     end
 
     on_intel do
-      url "https://github.com/joeyfeldberg/checkmatty/releases/download/v0.1.0/checkmatty-linux-x64.tar.gz"
-      sha256 "d521244960f42edc005d3694ce1a0fc99faf5474a6ce149a7398ea2364ccb9d6"
+      url "https://github.com/joeyfeldberg/checkmatty/releases/download/v0.1.1/checkmatty-linux-x64.tar.gz"
+      sha256 "41da1cd5a710d17d48cf71021168e2d3ff0791356ceef14c4f750eb1829f7d1f"
     end
   end
 
